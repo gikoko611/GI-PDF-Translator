@@ -51,16 +51,16 @@ for number, path in enumerate(chapters, 1):
 document = """<!doctype html>
 <html lang="my"><head><meta charset="utf-8">
 <style>
-@page { size: A5; margin: 17mm 16mm 18mm;
+@page { size: A5; margin: 12mm 11mm 13mm;
   @bottom-center { content: counter(page); font-family: "Noto Sans Myanmar"; font-size: 8pt; color: #777; } }
 html, body { font-family: "Noto Sans Myanmar", "Myanmar Text", sans-serif; }
-body { font-size: 10.5pt; line-height: 1.85; color: #171717; text-align: justify; }
-h1 { font-size: 17pt; text-align: center; margin: 0 0 18pt; line-height: 1.6; }
-h2 { font-size: 14pt; text-align: center; margin: 0 0 16pt; }
-p { margin: 0 0 8pt; text-indent: 1.2em; }
+body { font-size: 9.3pt; line-height: 1.55; color: #171717; text-align: justify; }
+h1 { font-size: 15pt; text-align: center; margin: 0 0 18pt; line-height: 1.6; }
+h2 { font-size: 12.5pt; text-align: center; margin: 0 0 16pt; }
+p { margin: 0 0 5.5pt; text-indent: 1em; }
 .chapter { page-break-before: always; }
 .cover { page-break-after: always; height: 210mm; display: flex; flex-direction: column; justify-content: center; text-align: center; }
-.cover h1 { font-size: 25pt; }
+.cover h1 { font-size: 22pt; }
 .subtitle { font-size: 12pt; margin-top: 16pt; }
 .toc { page-break-after: always; }
 .toc ol { columns: 2; column-gap: 12mm; padding-left: 1.5em; }

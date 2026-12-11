@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add novel/dist/
+          git add -f novel/dist/
           git commit -m "Build Burmese novel PDF" || echo "No PDF changes"
           git push
       - name: Upload PDF artifact

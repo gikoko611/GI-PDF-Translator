@@ -36,7 +36,7 @@ body { font-size:9.5pt; line-height:1.65; color:#171717; text-align:justify; }
 h1 { font-size:18pt; text-align:center; line-height:1.7; }
 h2 { font-size:13pt; text-align:center; line-height:1.7; margin:0 0 18pt; }
 p { margin:0 0 7pt; text-indent:1.2em; }
-.cover { page-break-after:always; height:210mm; display:flex; flex-direction:column; justify-content:center; text-align:center; }
+.cover { page-break-after:always; height:210mm; margin:-13mm -12mm -14mm; }\n.cover img { width:100%; height:100%; object-fit:cover; display:block; }
 .cover .sub { font-size:12pt; margin-top:18pt; }
 .toc { page-break-after:always; }
 .toc ol { columns:2; column-gap:10mm; padding-left:1.5em; }
@@ -45,7 +45,7 @@ p { margin:0 0 7pt; text-indent:1.2em; }
 .toc a::after { content:leader('.') target-counter(attr(href),page); }
 .chapter { page-break-before:always; }
 </style></head><body>
-<div class="cover"><h1>နောက်ဆုံးမိုးသောက်ချိန်</h1><div class="sub">ရှင်သန်ရေး • ကမ္ဘာပျက်ပြီးနောက် လူသားတို့၏ခရီး</div><div class="sub">ဗဟုသုတနှင့် စွန့်စားခန်းပါဝင်သော မူရင်းမြန်မာဝတ္ထု</div></div>
+<div class="cover"><img src="cover.svg" alt="နောက်ဆုံးမိုးသောက်ချိန် — Powered by အိုင်ကိုကို"/></div>
 <section class="toc"><h1>မာတိကာ</h1><ol>''' + ''.join(toc) + '''</ol></section>''' + '\n'.join(parts) + '</body></html>'
 out = ROOT / "dist" / "နောက်ဆုံးမိုးသောက်ချိန်.pdf"
 out.parent.mkdir(parents=True, exist_ok=True)

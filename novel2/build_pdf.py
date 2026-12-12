@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 CHAPTER_DIR = ROOT / "chapters"
 by_number = {}
 for path in CHAPTER_DIR.glob("*.md"):
-    m = re.match(r"^(\\d+)-", path.name)
+    m = re.match(r"^(\d+)-", path.name)
     if m:
         n = int(m.group(1))
         if n in by_number:
@@ -24,7 +24,7 @@ chapters = [by_number[n] for n in expected]
 parts, toc = [], []
 for n, path in enumerate(chapters, 1):
     source = path.read_text(encoding="utf-8")
-    m = re.search(r"^##\\s+(.+)$", source, re.M)
+    m = re.search(r"^##\s+(.+)$", source, re.M)
     title = m.group(1).strip() if m else f"အခန်း {n}"
     anchor = f"chapter-{n:02d}"
     toc.append(f'<li><a href="#{anchor}">{html.escape(title)}</a></li>')
@@ -46,7 +46,7 @@ p { margin:0 0 7pt; text-indent:1.2em; }
 .chapter { page-break-before:always; }
 </style></head><body>
 <div class="cover"><h1>နောက်ဆုံးမိုးသောက်ချိန်</h1><div class="sub">ရှင်သန်ရေး • ကမ္ဘာပျက်ပြီးနောက် လူသားတို့၏ခရီး</div><div class="sub">ဗဟုသုတနှင့် စွန့်စားခန်းပါဝင်သော မူရင်းမြန်မာဝတ္ထု</div></div>
-<section class="toc"><h1>မာတိကာ</h1><ol>''' + ''.join(toc) + '''</ol></section>''' + '\\n'.join(parts) + '</body></html>'
+<section class="toc"><h1>မာတိကာ</h1><ol>''' + ''.join(toc) + '''</ol></section>''' + '\n'.join(parts) + '</body></html>'
 out = ROOT / "dist" / "နောက်ဆုံးမိုးသောက်ချိန်.pdf"
 out.parent.mkdir(parents=True, exist_ok=True)
 HTML(string=document, base_url=str(ROOT)).write_pdf(out)

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1754" viewBox="0 0 1240 1754">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#090d16"/><stop offset=".48" stop-color="#3b2428"/><stop offset=".78" stop-color="#d66b32"/><stop offset="1" stop-color="#101820"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#fff0b2"/><stop offset=".45" stop-color="#ffb34d"/><stop offset="1" stop-color="#d84b25"/></radialGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0b5"/><stop offset=".5" stop-color="#e5a83f"/><stop offset="1" stop-color="#8b4b1e"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1240" height="1754" fill="url(#sky)"/>
+<circle cx="830" cy="680" r="215" fill="#ff9b3e" opacity=".22" filter="url(#glow)"/>
+<circle cx="830" cy="680" r="155" fill="url(#sun)"/>
+<path d="M0 620 Q180 510 340 610T680 570T1240 540V900H0Z" fill="#141a22" opacity=".88"/>
+<path d="M0 780 L80 700 130 740 200 610 260 700 330 640 390 760 470 680 530 760 620 650 690 760 770 690 850 760 920 640 1010 750 1080 670 1160 740 1240 650V1100H0Z" fill="#1b2028"/>
+<g fill="#10151d"><path d="M0 900V700h95v200M110 900V620h80v280M205 900V760h110v140M340 900V650h70v250M430 900V720h125v180M590 900V600h100v300M720 900V730h100v170M850 900V660h80v240M960 900V710h130v190M1110 900V620h90v280"/></g>
+<g stroke="#d38b4b" stroke-width="5" opacity=".35"><path d="M130 680v170m20-170v170M370 690v160m22-160v160M625 640v210m24-210v210M990 730v120"/></g>
+<path d="M0 950 Q280 900 500 960T900 930T1240 960V1754H0Z" fill="#080d13"/>
+<path d="M0 1040 Q280 990 500 1045T900 1020T1240 1050" fill="none" stroke="#dc8d48" stroke-width="6" opacity=".5"/>
+<g fill="#05080c">
+ <path d="M150 1440l35-220 70-80 65 80 40 220z"/><circle cx="255" cy="1120" r="58"/>
+ <path d="M420 1460l30-190 65-65 62 65 35 190z"/><circle cx="515" cy="1170" r="48"/>
+ <path d="M610 1460l25-170 55-60 58 60 30 170z"/><circle cx="690" cy="1190" r="42"/>
+ <path d="M825 1460l30-195 65-65 65 65 35 195z"/><circle cx="920" cy="1160" r="50"/>
+</g>
+<path d="M0 1540H1240" stroke="#d7a14e" stroke-width="3" opacity=".8"/>
+<text x="620" y="170" text-anchor="middle" fill="#f4d38b" font-family="Noto Sans Myanmar,sans-serif" font-size="34" letter-spacing="8">G.I • ORIGINAL MYANMAR NOVEL</text>
+<text x="620" y="330" text-anchor="middle" fill="#fff8e8" font-family="Noto Sans Myanmar,sans-serif" font-size="92" font-weight="bold">နောက်ဆုံး</text>
+<text x="620" y="455" text-anchor="middle" fill="url(#gold)" stroke="#3b2115" stroke-width="2" paint-order="stroke" font-family="Noto Sans Myanmar,sans-serif" font-size="105" font-weight="bold">မိုးသောက်ချိန်</text>
+<text x="620" y="535" text-anchor="middle" fill="#f6dfbd" font-family="Noto Sans Myanmar,sans-serif" font-size="32">ရှင်သန်ရေး • ကမ္ဘာပျက်ပြီးနောက် လူသားတို့၏ခရီး</text>
+<text x="620" y="1605" text-anchor="middle" fill="#f4d38b" font-family="Noto Sans Myanmar,sans-serif" font-size="32">ရေ • အစားအစာ • ဆေးဝါး • မျှော်လင့်ချက်</text>
+<rect x="245" y="1645" width="750" height="75" rx="16" fill="#17120e" stroke="#dba94e" stroke-width="4"/>
+<text x="620" y="1697" text-anchor="middle" fill="#f5c75d" font-family="Noto Sans Myanmar,sans-serif" font-size="35" font-weight="bold">Powered by အိုင်ကိုကို</text>
+</svg>

@@ -1,0 +1,41 @@
+name: Build နောက်ဆုံးမိုးသောက်ချိန် PDF
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "novel2/**"
+      - ".github/workflows/build-post-apocalyptic-novel.yml"
+permissions:
+  contents: write
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Myanmar fonts and PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-core fonts-noto-extra poppler-utils
+          fc-match "Noto Sans Myanmar"
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip weasyprint markdown
+      - name: Build PDF
+        run: python novel2/build_pdf.py
+      - name: Verify PDF
+        run: |
+          pdfinfo novel2/dist/*.pdf
+          PAGES=$(pdfinfo novel2/dist/*.pdf | awk '/^Pages:/ {print $2}')
+          echo "Rendered pages: $PAGES"
+          if [ "$PAGES" -lt 250 ]; then echo "Not yet at the 300-page target"; exit 1; fi
+      - name: Commit PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f novel2/dist/
+          git commit -m "Build နောက်ဆုံးမိုးသောက်ချိန် PDF" || echo "No PDF changes"
+          git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: last-morning-novel-pdf
+          path: novel2/dist/*.pdf
+          if-no-files-found: error

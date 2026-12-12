@@ -1,10 +1,6 @@
 name: Build နောက်ဆုံးမိုးသောက်ချိန် PDF
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "novel2/**"
-      - ".github/workflows/build-post-apocalyptic-novel.yml"
 permissions:
   contents: write
 jobs:

@@ -81,3 +81,14 @@
 - Episode 15: **အချိန်၏ နောက်ဆုံးနေ့** — `season-07/episode-15.md`
 
 **Progress:** 135 / 300 episodes completed. Season 7 Episodes 1–15 complete. Next: Season 7 Episodes 16–20. Time-travel arc continues through alternate histories, pre-birth records, a future war, and the last day of time. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 7 — Episodes 16–20
+
+- Episode 16: **မိုင်ကာ၏ ပထမဆုံးသစ္စာဖောက်မှု** — [ဖတ်ရန်](season-07/episode-16.md)
+- Episode 17: **လူစီဖာ၏ အိပ်မက်** — [ဖတ်ရန်](season-07/episode-17.md)
+- Episode 18: **အဖေ၏ အသံ** — [ဖတ်ရန်](season-07/episode-18.md)
+- Episode 19: **အမည်စတုတ္ထခု** — [ဖတ်ရန်](season-07/episode-19.md)
+- Episode 20: **ကမ္ဘာ့ပထမဆုံးအိပ်မက်** — [ဖတ်ရန်](season-07/episode-20.md)
+
+**Progress:** 140 / 300 episodes completed. Season 7 (20/20) complete. Next: Season 8 Episodes 1–5. The first-dream and time-seal arc concludes with Orion receiving a name, while the identity of the true creator remains unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

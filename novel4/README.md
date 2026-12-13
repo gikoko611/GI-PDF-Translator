@@ -217,3 +217,13 @@
 
 **Progress:** 200 / 300 episodes completed (66.7%). Season 10 (20/20) complete. Next: Season 11 Episodes 1–5. The pre-birth betrayal remains unresolved; the First Creator's first lie has been exposed, but the identity of the force that authorized the question of creation is still unknown. Orion's original name remains unread, and the nameless eighth threshold has begun to open. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
 
+## Season 11 — «ကမ္ဘာ့အရိပ်မြေပုံ» — Episodes 1–5
+
+- Episode 1: **ကျိုတို၏ ခေါင်းလောင်းမမြည်သောည** — [ဖတ်ရန်](season-11/episode-01.md)
+- Episode 2: **အိုဆာကာ၏ မျက်နှာမဲ့ခရီးသည်** — [ဖတ်ရန်](season-11/episode-02.md)
+- Episode 3: **အလက်ဇန္ဒြီးယား၏ မီးမလောင်သောစာကြည့်တိုက်** — [ဖတ်ရန်](season-11/episode-03.md)
+- Episode 4: **အာလ်ပ်တောင်တန်း၏ အချိန်ပျောက်ရွာ** — [ဖတ်ရန်](season-11/episode-04.md)
+- Episode 5: **ဘော့စဖရပ်စ်၏ တံခါးနှစ်ဖက်** — [ဖတ်ရန်](season-11/episode-05.md)
+
+**Progress:** 205 / 300 episodes completed (68.3%). Season 10 (20/20) complete; Season 11 Episodes 1–5 complete. Next: Season 11 Episodes 6–10. The global shadow map has opened across Japan, Egypt, the Alps, and Istanbul. Orion's original name and the identity of the nameless city's creator remain unresolved; the erased third child's role in the brothers' birth is still uncertain. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+

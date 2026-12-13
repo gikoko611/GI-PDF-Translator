@@ -140,4 +140,15 @@
 - Episode 4: **ခုနစ်တံခါး၏မြေပုံ** — [ဖတ်ရန်](season-09/episode-04.md)
 - Episode 5: **ဘုရင်၏ပထမဆုံးအမည်** — [ဖတ်ရန်](season-09/episode-05.md)
 
-**Progress:** 165 / 300 episodes completed (55%). Season 9 Episodes 1–5 complete. Next: Season 9 Episodes 6–10. The first gate reveals Antechron, the shadowless gatekeeper, the map of seven gates, and Micah's connection to the Seventh King. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+**Progress:** 170 / 300 episodes completed (56.7%). Season 9 Episodes 1–10 complete. Next: Season 9 Episodes 11–15. The seven-gate mystery deepens as Elias and Micah confront the forgotten sibling, the shadow palace, and the divided crown. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 9 — «သတ္တမမြောက်ဘုရင်» — Episodes 6–10
+
+- Episode 6: **ခြောက်တံခါး၏အသံ** — [ဖတ်ရန်](season-09/episode-06.md)
+- Episode 7: **မေ့လျော့ခြင်းပင်လယ်၏သက်သေ** — [ဖတ်ရန်](season-09/episode-07.md)
+- Episode 8: **သရဖူမရှိသောဘုရင်** — [ဖတ်ရန်](season-09/episode-08.md)
+- Episode 9: **အရိပ်နန်းတော်၏စစ်ပွဲ** — [ဖတ်ရန်](season-09/episode-09.md)
+- Episode 10: **အစ်ကို၏အမည်** — [ဖတ်ရန်](season-09/episode-10.md)
+
+**Progress:** 170 / 300 episodes completed (56.7%). Season 9 Episodes 1–10 complete. Next: Season 9 Episodes 11–15. The forgotten elder sibling, the divided crown, and the true nature of the Seventh King now threaten the Ward family’s history. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

@@ -379,3 +379,14 @@
 - Episode 15: **အိမ်ပြန်မရသောသူ** — [ဖတ်ရန်](season-14/episode-15.md)
 
 **Progress:** 275 / 300 episodes completed (91.7%). Season 14 Episodes 1–15 complete. Next: Season 14 Episodes 16–20. The brothers encounter a world that never existed, revisit the first promise made before creation, and refuse to accept an imposed family role or sacrifice. The final two seals are beginning to reveal what they bind; the identity of the forgotten child, Orion's original name-giver, the mother's true name, and the being who watched before the first door remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 14 — «နောက်ဆုံးတံဆိပ်များ» — Episodes 16–20
+
+- Episode 16: **မိခင်၏ နောက်ဆုံးအမှတ်တရ** — [ဖတ်ရန်](season-14/episode-16.md)
+- Episode 17: **တံဆိပ်၏ အခြားတစ်ဖက်** — [ဖတ်ရန်](season-14/episode-17.md)
+- Episode 18: **ဖန်ဆင်းခြင်းကို ငြင်းပယ်သူ** — [ဖတ်ရန်](season-14/episode-18.md)
+- Episode 19: **တံခါးမရှိခင်က စောင့်သူ** — [ဖတ်ရန်](season-14/episode-19.md)
+- Episode 20: **နောက်ဆုံးတံဆိပ်၏ နောက်ကွယ်** — [ဖတ်ရန်](season-14/episode-20.md)
+
+**Progress:** 280 / 300 episodes completed (93.3%). Season 14 Episodes 1–20 complete. Next: Season 15 Episodes 1–5. The final seals reveal that they were holding back an entity older than the First Creator, not simply locking away a forgotten world. Elias and Micah reject the roles imposed on them; Orion chooses not to reclaim a name at the cost of others' memories. The white eighth gate remains open, and the identity of the one who forgot the family remains unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

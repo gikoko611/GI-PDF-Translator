@@ -281,3 +281,14 @@
 - Episode 10: **အဖြူရောင်တံခါး၏ ပထမဆုံးသော့** — [ဖတ်ရန်](season-12/episode-10.md)
 
 **Progress:** 230 / 300 episodes completed (76.7%). Season 12 Episodes 1–10 complete. Next: Season 12 Episodes 11–15. The brothers travel back to the day their mother erased her name, discover why their father entered the threshold, and learn that Elias may once have been a door. The white gate warns that restoring the mother's name may erase one brother's birth. The identity of the nameless child and the origin of the faceless enemy remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 12 — «အမည်မဲ့ကမ္ဘာများ၏ စစ်ပွဲ» — Episodes 11–15
+
+- Episode 11: **အမည်မဲ့ကမ္ဘာ၏ တရားရုံး** — [ဖတ်ရန်](season-12/episode-11.md)
+- Episode 12: **စည်းမျဉ်းကို ရေးခဲ့သူ** — [ဖတ်ရန်](season-12/episode-12.md)
+- Episode 13: **မနေ့က ပြန်လာသော ကလေး** — [ဖတ်ရန်](season-12/episode-13.md)
+- Episode 14: **အမေ့၏ နောက်ဆုံးအမှတ်တရ** — [ဖတ်ရန်](season-12/episode-14.md)
+- Episode 15: **မျက်နှာမဲ့သူ၏ ပထမဆုံးအမည်** — [ဖတ်ရန်](season-12/episode-15.md)
+
+**Progress:** 235 / 300 episodes completed (78.3%). Season 12 Episodes 1–15 complete. Next: Season 12 Episodes 16–20. The brothers reach the nameless world's tribunal, discover the hand that wrote its law, and meet the child who concealed his own name. Elias loses a childhood memory of their mother; the faceless enemy's first name and the identity of the original remain unresolved. The final gate demands proof of one's own birth. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

@@ -103,3 +103,30 @@
 - Episode 5: **အချိန်ရပ်သွားသောနယ်စပ်** — [ဖတ်ရန်](season-08/episode-05.md)
 
 **Progress:** 160 / 300 episodes completed. Season 8 Episodes 1–5 complete. Next: Season 9 Episodes 1–5. The end-times signs have begun appearing across North America; the calendar, burning snow, disappearing towns, and frozen border reveal that someone is rewriting the boundaries of time. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 8 — Episodes 6–10
+
+- Episode 6: **မြေပုံမရှိတော့သောနိုင်ငံ** — [ဖတ်ရန်](season-08/episode-06.md)
+- Episode 7: **မျှော်လင့်ချက်တို့၏ သင်္ချိုင်း** — [ဖတ်ရန်](season-08/episode-07.md)
+- Episode 8: **ကမ္ဘာ့နောက်ဆုံးအသံလွှင့်ဌာန** — [ဖတ်ရန်](season-08/episode-08.md)
+- Episode 9: **အမည်ပျောက်သူ** — [ဖတ်ရန်](season-08/episode-09.md)
+- Episode 10: **ကောင်းကင်တံခါး၏ အရိပ်** — [ဖတ်ရန်](season-08/episode-10.md)
+
+## Season 8 — Episodes 11–15
+
+- Episode 11: **အမည်မဲ့ညီအစ်ကို** — [ဖတ်ရန်](season-08/episode-11.md)
+- Episode 12: **ကြယ်နှစ်စင်း၏ မူလ** — [ဖတ်ရန်](season-08/episode-12.md)
+- Episode 13: **အဖေ၏ မုသား** — [ဖတ်ရန်](season-08/episode-13.md)
+- Episode 14: **ပထမဆုံးသက်သေ၏ တရား** — [ဖတ်ရန်](season-08/episode-14.md)
+- Episode 15: **စာရေးသူ၏ နောက်ဆုံးစာမျက်နှာ** — [ဖတ်ရန်](season-08/episode-15.md)
+
+## Season 8 — Episodes 16–20
+
+- Episode 16: **အိပ်မက်ရေးသူ** — [ဖတ်ရန်](season-08/episode-16.md)
+- Episode 17: **စာမျက်နှာအပြင်ဘက်** — [ဖတ်ရန်](season-08/episode-17.md)
+- Episode 18: **သစ္စာဖောက်သူ၏ အမည်** — [ဖတ်ရန်](season-08/episode-18.md)
+- Episode 19: **ကမ္ဘာတစ်ခုလုံး၏ ရွေးချယ်မှု** — [ဖတ်ရန်](season-08/episode-19.md)
+- Episode 20: **အဆုံးသတ်ပြီးနောက်** — [ဖတ်ရန်](season-08/episode-20.md)
+
+**Progress:** 160 / 300 episodes completed. Season 8 (20/20) complete. Next: Season 9 Episodes 1–5. Season 8 concludes the end-times and rewritten-boundaries arc; the next season opens the mystery of seven gates and their keepers. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

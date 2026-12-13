@@ -1,3 +1,4 @@
+# Final PDF build trigger: render the complete 20-chapter manuscript.
 #!/usr/bin/env python3
 from pathlib import Path
 import re, html

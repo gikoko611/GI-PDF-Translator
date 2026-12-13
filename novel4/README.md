@@ -401,3 +401,14 @@
 - Episode 5: **မဖြစ်လာခဲ့သော အစ်ကို** — [ဖတ်ရန်](season-15/episode-05.md)
 
 **Progress:** 285 / 300 episodes completed (95%). Season 15 Episodes 1–5 complete. Next: Season 15 Episodes 6–10. The white eighth gate begins erasing family memories. The brothers discover evidence of an older sibling whose existence was removed from possible history, but the identity of the sibling, the one who cut away that future, and the role of the future Elias remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 15 — «အမည်မရှိသော နောက်ဆုံးစစ်ပွဲ» — Episodes 6–10
+
+- Episode 6: **မေ့သွားသော အနာဂတ်** — [ဖတ်ရန်](season-15/episode-06.md)
+- Episode 7: **မမွေးဖွားခဲ့သော နေ့** — [ဖတ်ရန်](season-15/episode-07.md)
+- Episode 8: **အမည်ကို ခိုးယူသူ** — [ဖတ်ရန်](season-15/episode-08.md)
+- Episode 9: **မိခင်မဖြစ်ခင်က အမည်** — [ဖတ်ရန်](season-15/episode-09.md)
+- Episode 10: **တံခါး၏ အခြားဘက်မှ စစ်ပွဲ** — [ဖတ်ရန်](season-15/episode-10.md)
+
+**Progress:** 290 / 300 episodes completed (96.7%). Season 15 Episodes 1–10 complete. Next: Season 15 Episodes 11–15. The nameless final war has begun; the future Elias's identity and his role in both opening and closing the eighth gate remain uncertain. The forgotten sibling's identity and the origin of the mother's different forms are still unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

@@ -140,4 +140,4 @@
 - Episode 4: **ခုနစ်တံခါး၏မြေပုံ** — [ဖတ်ရန်](season-09/episode-04.md)
 - Episode 5: **ဘုရင်၏ပထမဆုံးအမည်** — [ဖတ်ရန်](season-09/episode-05.md)
 
-**Progress:** 165 / 300 episodes completed (55%). Season 9 Episodes 1–5 complete. Next: Season 9 Episodes 6–10. The first gate reveals Antechрон, the shadowless gatekeeper, the map of seven gates, and Micah's connection to the Seventh King. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+**Progress:** 165 / 300 episodes completed (55%). Season 9 Episodes 1–5 complete. Next: Season 9 Episodes 6–10. The first gate reveals Antechron, the shadowless gatekeeper, the map of seven gates, and Micah's connection to the Seventh King. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

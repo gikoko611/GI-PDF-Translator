@@ -25,7 +25,7 @@ if actual != expected:
 toc, body = [], []
 for number, path in files:
     source = path.read_text(encoding="utf-8")
-    match = re.search(r"^##\\s+(.+)$", source, re.M)
+    match = re.search(r"^#\s+(.+)$", source, re.M)
     title = match.group(1).strip() if match else f"အခန်း {number}"
     anchor = f"chapter-{number:02d}"
     toc.append(f'<li><a href="#{anchor}">{html.escape(title)}</a></li>')

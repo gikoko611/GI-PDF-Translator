@@ -336,3 +336,14 @@
 - Episode 15: **မီးကို ထွန်းခဲ့သူ** — [ဖတ်ရန်](season-13/episode-15.md)
 
 **Progress:** 255 / 300 episodes completed (85%). Season 13 Episodes 1–15 complete. Next: Season 13 Episodes 16–20. The brothers uncover the possibility of a forgotten first son and a family choice made before their birth. Orion's handwriting appears on the record of the burned name, but whether he truly made that choice remains unresolved. The one who lit the fire is still hidden, and the witness who wrote the names may awaken when the final name is read. The mother's true name, Orion's original name-giver, and the being older than the First Creator remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 13 — «အချိန်၏ နောက်ဆုံးသက်သေ» — Episodes 16–20
+
+- Episode 16: **အချိန်မရှိခဲ့သော နေရာ** — [ဖတ်ရန်](season-13/episode-16.md)
+- Episode 17: **နာမည်မတူသော သက်သေ** — [ဖတ်ရန်](season-13/episode-17.md)
+- Episode 18: **အမေမမှတ်မိသော ကလေး** — [ဖတ်ရန်](season-13/episode-18.md)
+- Episode 19: **ဖန်ဆင်းခြင်းမတိုင်မီက သက်သေ** — [ဖတ်ရန်](season-13/episode-19.md)
+- Episode 20: **အချိန်၏ နောက်ဆုံးသက်သေ** — [ဖတ်ရန်](season-13/episode-20.md)
+
+**Progress:** 260 / 300 episodes completed (86.7%). Season 13 Episodes 1–20 complete. Next: Season 14 Episodes 1–5. The brothers choose to preserve the forgotten first son's existence as a witnessed possibility rather than rewrite their own births. The eighth gate closes, but the being who caused witnesses to exist begins to awaken. The first son's identity, Orion's original name-giver, the mother's true name, and the primordial being's origin remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

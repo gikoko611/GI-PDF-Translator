@@ -259,3 +259,14 @@
 - Episode 20: **ကမ္ဘာ့အရိပ်မြေပုံ၏ နောက်ဆုံးစာမျက်နှာ** — [ဖတ်ရန်](season-11/episode-20.md)
 
 **Progress:** 220 / 300 episodes completed (73.3%). Season 11 (20/20) complete. Next: Season 12 Episodes 1–5. The Antarctic gate, the mother's erased name, the nameless third child, and the judge of waiting reveal the eight excluded worlds. The identity of the force that denies the existence of witnesses remains unresolved. Season 12 begins the war of the nameless worlds. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 12 — «အမည်မဲ့ကမ္ဘာများ၏ စစ်ပွဲ» — Episodes 1–5
+
+- Episode 1: **အမည်မဲ့ကမ္ဘာ၏ ပထမဆုံးစစ်မြေပြင်** — [ဖတ်ရန်](season-12/episode-01.md)
+- Episode 2: **ဆိုးလ်မြို့၏ မျက်နှာပြောင်းလဲသူ** — [ဖတ်ရန်](season-12/episode-02.md)
+- Episode 3: **ပစိဖိတ်သမုဒ္ဒရာအောက်က မြို့** — [ဖတ်ရန်](season-12/episode-03.md)
+- Episode 4: **ဆာဟာရာ၏ အချိန်မရှိသော စာကြည့်တိုက်** — [ဖတ်ရန်](season-12/episode-04.md)
+- Episode 5: **အနာဂတ်နှစ်ခု၏ စစ်ပွဲ** — [ဖတ်ရန်](season-12/episode-05.md)
+
+**Progress:** 225 / 300 episodes completed (75%). Season 12 Episodes 1–5 complete. Next: Season 12 Episodes 6–10. The nameless-world conflict begins in Osaka, moves through Seoul, the Pacific, and the Sahara, and reveals the faceless enemy as an absence born when the mother erased the nameless worlds. The brothers' competing futures and the mother's erased past remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

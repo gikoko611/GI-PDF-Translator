@@ -152,3 +152,14 @@
 - Episode 10: **အစ်ကို၏အမည်** — [ဖတ်ရန်](season-09/episode-10.md)
 
 **Progress:** 170 / 300 episodes completed (56.7%). Season 9 Episodes 1–10 complete. Next: Season 9 Episodes 11–15. The forgotten elder sibling, the divided crown, and the true nature of the Seventh King now threaten the Ward family’s history. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 9 — «သတ္တမမြောက်ဘုရင်» — Episodes 11–15
+
+- Episode 11: **ကလေး၏နောက်ကွယ်က အသံ** — [ဖတ်ရန်](season-09/episode-11.md)
+- Episode 12: **အိမ်ဟောင်း၏ တတိယပန်းကန်** — [ဖတ်ရန်](season-09/episode-12.md)
+- Episode 13: **မှတ်ဉာဏ်ကို ဝယ်ယူသူများ** — [ဖတ်ရန်](season-09/episode-13.md)
+- Episode 14: **မနက်ဖြန်၏ မွေးနေ့** — [ဖတ်ရန်](season-09/episode-14.md)
+- Episode 15: **သရဖူ၏ အခြားတစ်ဖက်** — [ဖတ်ရန်](season-09/episode-15.md)
+
+**Progress:** 175 / 300 episodes completed (58.3%). Season 9 Episodes 1–15 complete. Next: Season 9 Episodes 16–20. The forgotten sibling’s identity remains unresolved; the Ward family’s erased memories, the future-born child, and the divided crown now point toward a deeper origin behind the Seventh King. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

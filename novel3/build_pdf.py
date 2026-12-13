@@ -42,7 +42,7 @@ document = """<!doctype html>
   @bottom-center { content: counter(page); font-family: "Noto Sans Myanmar"; font-size: 8pt; color: #8b8179; }
 }
 html, body { font-family: "Noto Sans Myanmar", "Myanmar Text", sans-serif; }
-body { font-size: 10pt; line-height: 1.72; color: #211b1b; text-align: justify; }
+body { font-size: 11pt; line-height: 1.82; color: #211b1b; text-align: justify; }
 .cover { page-break-after: always; height: 210mm; margin: -14mm -13mm -15mm; }
 .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .toc { page-break-after: always; }

@@ -1,0 +1,40 @@
+name: Build အမှောင်၏ နောက်ဆုံးဘုရင် PDF
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Myanmar fonts and PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-core fonts-noto-extra poppler-utils
+          fc-match "Noto Sans Myanmar"
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip weasyprint markdown
+      - name: Build 20-chapter novel PDF
+        run: python novel3/build_pdf.py
+      - name: Verify approximately 300 A5 pages
+        run: |
+          pdfinfo novel3/dist/*.pdf
+          PAGES=$(pdfinfo novel3/dist/*.pdf | awk '/^Pages:/ {print $2}')
+          echo "Rendered pages: $PAGES"
+          if [ "$PAGES" -lt 280 ] || [ "$PAGES" -gt 320 ]; then
+            echo "Expected 280-320 pages; adjust manuscript/layout before publishing."
+            exit 1
+          fi
+      - name: Commit PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f novel3/dist/
+          git commit -m "Build အမှောင်၏ နောက်ဆုံးဘုရင် PDF" || echo "No PDF changes"
+          git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dark-king-myanmar-novel-pdf
+          path: novel3/dist/*.pdf
+          if-no-files-found: error

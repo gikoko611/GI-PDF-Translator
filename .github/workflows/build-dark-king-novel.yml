@@ -1,6 +1,11 @@
 name: Build အမှောင်၏ နောက်ဆုံးဘုရင် PDF
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'novel3/build_pdf.py'
 permissions:
   contents: write
 jobs:

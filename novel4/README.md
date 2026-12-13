@@ -248,3 +248,14 @@
 - Episode 15: **ရေခဲထဲက ပထမဆုံးသက်သေ** — [ဖတ်ရန်](season-11/episode-15.md)
 
 **Progress:** 215 / 300 episodes completed (71.7%). Season 11 Episodes 1–15 complete. Next: Season 11 Episodes 16–20. The blank edge of the world map leads to the last tribunal of witnesses; the brothers encounter the past meeting of their parents, Orion's name-giver, and the first witness beneath Antarctic ice. The mother's forgotten identity and the nameless third child's role remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 11 — «ကမ္ဘာ့အရိပ်မြေပုံ» — Episodes 16–20
+
+- Episode 16: **ရေခဲတံခါး၏ အခြားဘက်** — [ဖတ်ရန်](season-11/episode-16.md)
+- Episode 17: **မေ့ပျောက်ခံရသော အမည်** — [ဖတ်ရန်](season-11/episode-17.md)
+- Episode 18: **တတိယကလေး၏ အရိပ်** — [ဖတ်ရန်](season-11/episode-18.md)
+- Episode 19: **စောင့်ဆိုင်းခြင်း၏ တရားသူကြီး** — [ဖတ်ရန်](season-11/episode-19.md)
+- Episode 20: **ကမ္ဘာ့အရိပ်မြေပုံ၏ နောက်ဆုံးစာမျက်နှာ** — [ဖတ်ရန်](season-11/episode-20.md)
+
+**Progress:** 220 / 300 episodes completed (73.3%). Season 11 (20/20) complete. Next: Season 12 Episodes 1–5. The Antarctic gate, the mother's erased name, the nameless third child, and the judge of waiting reveal the eight excluded worlds. The identity of the force that denies the existence of witnesses remains unresolved. Season 12 begins the war of the nameless worlds. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

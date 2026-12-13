@@ -303,3 +303,14 @@
 - Episode 20: **အမည်မဲ့ကမ္ဘာများ၏ စစ်ပွဲ** — [ဖတ်ရန်](season-12/episode-20.md)
 
 **Progress:** 240 / 300 episodes completed (80%). Season 12 (20/20) complete. Next: Season 13 Episodes 1–5. The brothers prove their own existence, uncover a possible shared origin before their separation, and learn that the one who enabled their father's existence is not necessarily their mother. The nameless worlds are linked, but the white gate remains unopened. The faceless one's first identity, the mother's true name, Orion's name-giver, and the being older than the First Creator remain unresolved. Season 13 is titled «အချိန်၏ နောက်ဆုံးသက်သေ». PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 13 — «အချိန်၏ နောက်ဆုံးသက်သေ» — Episodes 1–5
+
+- Episode 1: **မနက်ဖြန်မှ ရောက်လာသော အလောင်း** — [ဖတ်ရန်](season-13/episode-01.md)
+- Episode 2: **၁၉၈၆ ခုနှစ်၏ မမွေးဖွားသေးသောလူ** — [ဖတ်ရန်](season-13/episode-02.md)
+- Episode 3: **နောက်ပြန်စီးသော မြစ်** — [ဖတ်ရန်](season-13/episode-03.md)
+- Episode 4: **တစ်နေ့တည်းတွင် သေဆုံးခဲ့သောမြို့** — [ဖတ်ရန်](season-13/episode-04.md)
+- Episode 5: **အချိန်၏ ပထမဆုံးသက်သေ** — [ဖတ်ရန်](season-13/episode-05.md)
+
+**Progress:** 245 / 300 episodes completed (81.7%). Season 13 Episodes 1–5 complete. Next: Season 13 Episodes 6–10. A future corpse bearing Orion's face leads the brothers to 1986, where they meet a man not yet born and a possible third brother. They discover a town trapped on the day it died and encounter the first witness of time. A child who claims to have decided to erase the brothers before their birth now waits beyond the Witness door. The mother's true name, Orion's name-giver, and the identity of the being older than the First Creator remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

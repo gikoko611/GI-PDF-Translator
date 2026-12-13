@@ -173,4 +173,4 @@
 - Episode 19: **သတ္တမဘုရင်၏ တရားရုံး** — [ဖတ်ရန်](season-09/episode-19.md)
 - Episode 20: **ဘုရင်နိုးထသောအခါ** — [ဖတ်ရန်](season-09/episode-20.md)
 
-**Progress:** 180 / 300 episodes completed (60%). Season 9 (20/20) complete. Next: Season 10 Episodes 1–5. The divided crown is broken, but the First Creator behind the Seventh King has awakened; the Ward family must now confront the origin of their own creation. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+**Progress:** 185 / 300 episodes completed (61.7%). Season 9 (20/20) complete. Next: Season 10 Episodes 1–5. The divided crown is broken, but the First Creator behind the Seventh King has awakened; the Ward family must now confront the origin of their own creation. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

@@ -185,3 +185,14 @@
 - Episode 5: **ကမ္ဘာကို ပထမဆုံးအကြိမ် မက်မောသူ** — [ဖတ်ရန်](season-10/episode-05.md)
 
 **Progress:** 185 / 300 episodes completed (61.7%). Season 10 Episodes 1–5 complete. Next: Season 10 Episodes 6–10. The First Creator's identity remains unresolved; the Ward brothers must confront the worlds excluded by their first choices, while the erased sibling and their parents' divided history remain central mysteries. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 10 — «ပထမဆုံးဖန်ဆင်းရှင်» — Episodes 6–10
+
+- Episode 6: **အိပ်မက်ထဲက ဖခင်** — [ဖတ်ရန်](season-10/episode-06.md)
+- Episode 7: **ပျောက်ဆုံးသွားသော ရွေးချယ်မှုများ** — [ဖတ်ရန်](season-10/episode-07.md)
+- Episode 8: **တံခါးနောက်က ကလေးငယ်** — [ဖတ်ရန်](season-10/episode-08.md)
+- Episode 9: **အမည်ကို ခိုးယူသူ** — [ဖတ်ရန်](season-10/episode-09.md)
+- Episode 10: **အမည်မပေးရသေးသော သစ္စာ** — [ဖတ်ရန်](season-10/episode-10.md)
+
+**Progress:** 190 / 300 episodes completed (63.3%). Season 10 Episodes 1–10 complete. Next: Season 10 Episodes 11–15. The erased sibling, the first unnamed child, Orion's original identity, and the brothers' pre-birth betrayal remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

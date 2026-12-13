@@ -163,3 +163,14 @@
 - Episode 15: **သရဖူ၏ အခြားတစ်ဖက်** — [ဖတ်ရန်](season-09/episode-15.md)
 
 **Progress:** 175 / 300 episodes completed (58.3%). Season 9 Episodes 1–15 complete. Next: Season 9 Episodes 16–20. The forgotten sibling’s identity remains unresolved; the Ward family’s erased memories, the future-born child, and the divided crown now point toward a deeper origin behind the Seventh King. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 9 — «သတ္တမမြောက်ဘုရင်» — Episodes 16–20
+
+- Episode 16: **အမေ၏ မူလနာမည်** — [ဖတ်ရန်](season-09/episode-16.md)
+- Episode 17: **ရေကန်အောက်က ဘုရားကျောင်း** — [ဖတ်ရန်](season-09/episode-17.md)
+- Episode 18: **အဖေဖြစ်လာမည့်သူ** — [ဖတ်ရန်](season-09/episode-18.md)
+- Episode 19: **သတ္တမဘုရင်၏ တရားရုံး** — [ဖတ်ရန်](season-09/episode-19.md)
+- Episode 20: **ဘုရင်နိုးထသောအခါ** — [ဖတ်ရန်](season-09/episode-20.md)
+
+**Progress:** 180 / 300 episodes completed (60%). Season 9 (20/20) complete. Next: Season 10 Episodes 1–5. The divided crown is broken, but the First Creator behind the Seventh King has awakened; the Ward family must now confront the origin of their own creation. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

@@ -270,3 +270,14 @@
 - Episode 5: **အနာဂတ်နှစ်ခု၏ စစ်ပွဲ** — [ဖတ်ရန်](season-12/episode-05.md)
 
 **Progress:** 225 / 300 episodes completed (75%). Season 12 Episodes 1–5 complete. Next: Season 12 Episodes 6–10. The nameless-world conflict begins in Osaka, moves through Seoul, the Pacific, and the Sahara, and reveals the faceless enemy as an absence born when the mother erased the nameless worlds. The brothers' competing futures and the mother's erased past remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 12 — «အမည်မဲ့ကမ္ဘာများ၏ စစ်ပွဲ» — Episodes 6–10
+
+- Episode 6: **အမေ့နာမည် ပျောက်ဆုံးခဲ့သောနေ့** — [ဖတ်ရန်](season-12/episode-06.md)
+- Episode 7: **၁၉၈၇ ခုနှစ်၏ နောက်ဆုံးသက်သေ** — [ဖတ်ရန်](season-12/episode-07.md)
+- Episode 8: **အဖေ့ကို မကယ်ရသော အကြောင်းရင်း** — [ဖတ်ရန်](season-12/episode-08.md)
+- Episode 9: **တံခါးဖြစ်ခဲ့သော အစ်ကို** — [ဖတ်ရန်](season-12/episode-09.md)
+- Episode 10: **အဖြူရောင်တံခါး၏ ပထမဆုံးသော့** — [ဖတ်ရန်](season-12/episode-10.md)
+
+**Progress:** 230 / 300 episodes completed (76.7%). Season 12 Episodes 1–10 complete. Next: Season 12 Episodes 11–15. The brothers travel back to the day their mother erased her name, discover why their father entered the threshold, and learn that Elias may once have been a door. The white gate warns that restoring the mother's name may erase one brother's birth. The identity of the nameless child and the origin of the faceless enemy remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

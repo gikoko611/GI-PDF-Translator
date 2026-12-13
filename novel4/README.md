@@ -102,4 +102,4 @@
 - Episode 4: **မြို့တိုင်းပျောက်သောနေ့** — [ဖတ်ရန်](season-08/episode-04.md)
 - Episode 5: **အချိန်ရပ်သွားသောနယ်စပ်** — [ဖတ်ရန်](season-08/episode-05.md)
 
-**Progress:** 155 / 300 episodes completed. Season 8 Episodes 1–5 complete. Next: Season 8 Episodes 16–20. The end-times signs have begun appearing across North America; the calendar, burning snow, disappearing towns, and frozen border reveal that someone is rewriting the boundaries of time. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+**Progress:** 160 / 300 episodes completed. Season 8 Episodes 1–5 complete. Next: Season 9 Episodes 1–5. The end-times signs have begun appearing across North America; the calendar, burning snow, disappearing towns, and frozen border reveal that someone is rewriting the boundaries of time. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

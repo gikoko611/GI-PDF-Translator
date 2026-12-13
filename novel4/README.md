@@ -358,3 +358,14 @@
 - Episode 5: **အမည်မဲ့တံဆိပ်** — [ဖတ်ရန်](season-14/episode-05.md)
 
 **Progress:** 265 / 300 episodes completed (88.3%). Season 14 Episodes 1–5 complete. Next: Season 14 Episodes 6–10. The first five seals begin awakening across America. The brothers discover that the seals are not merely locks but bindings holding witnesses on either side of an ancient threshold. The nameless seal reveals a child connected to Orion's forgotten identity, but their relationship remains unresolved. The final two seals and the one who wrote the first contract remain unknown. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 14 — «နောက်ဆုံးတံဆိပ်များ» — Episodes 6–10
+
+- Episode 6: **သေခြင်းကို လှည့်စားသူ** — [ဖတ်ရန်](season-14/episode-06.md)
+- Episode 7: **တံခါး၏ အရိုး** — [ဖတ်ရန်](season-14/episode-07.md)
+- Episode 8: **နောက်ဆုံးသက်သေ** — [ဖတ်ရန်](season-14/episode-08.md)
+- Episode 9: **မုဆိုးတို့၏ ဆုံးဖြတ်ချက်** — [ဖတ်ရန်](season-14/episode-09.md)
+- Episode 10: **ကမ္ဘာ့အဆုံးကို စောင့်သူ** — [ဖတ်ရန်](season-14/episode-10.md)
+
+**Progress:** 270 / 300 episodes completed (90%). Season 14 Episodes 1–10 complete. Next: Season 14 Episodes 11–15. The first five seals have awakened and revealed their role as bindings for forgotten witnesses. The brothers refuse imposed roles as door and key. Orion's forgotten name and the identity of the ancient watcher remain unresolved. The final two seals and the true purpose of the bindings remain unknown. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

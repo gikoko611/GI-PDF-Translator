@@ -196,3 +196,14 @@
 - Episode 10: **အမည်မပေးရသေးသော သစ္စာ** — [ဖတ်ရန်](season-10/episode-10.md)
 
 **Progress:** 190 / 300 episodes completed (63.3%). Season 10 Episodes 1–10 complete. Next: Season 10 Episodes 11–15. The erased sibling, the first unnamed child, Orion's original identity, and the brothers' pre-birth betrayal remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+## Season 10 — «ပထမဆုံးဖန်ဆင်းရှင်» — Episodes 11–15
+
+- Episode 11: **မွေးဖွားခြင်းမတိုင်မီ သုံးရက်** — [ဖတ်ရန်](season-10/episode-11.md)
+- Episode 12: **ပထမဆုံးသစ္စာဖောက်မှု** — [ဖတ်ရန်](season-10/episode-12.md)
+- Episode 13: **အမည်ပေးသူ၏ အရိပ်** — [ဖတ်ရန်](season-10/episode-13.md)
+- Episode 14: **မိခင်၏ မရွေးချယ်မှု** — [ဖတ်ရန်](season-10/episode-14.md)
+- Episode 15: **တံခါးမဖွင့်မီ** — [ဖတ်ရန်](season-10/episode-15.md)
+
+**Progress:** 195 / 300 episodes completed (65%). Season 10 Episodes 1–15 complete. Next: Season 10 Episodes 16–20. The pre-birth betrayal, Orion's name-giver, the mother's refusal to choose between worlds, and the origin of the seven gates remain unresolved. A nameless eighth threshold has appeared; the force behind the gates has begun to awaken. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+

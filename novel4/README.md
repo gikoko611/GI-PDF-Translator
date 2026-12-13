@@ -227,3 +227,13 @@
 
 **Progress:** 205 / 300 episodes completed (68.3%). Season 10 (20/20) complete; Season 11 Episodes 1–5 complete. Next: Season 11 Episodes 6–10. The global shadow map has opened across Japan, Egypt, the Alps, and Istanbul. Orion's original name and the identity of the nameless city's creator remain unresolved; the erased third child's role in the brothers' birth is still uncertain. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
 
+## Season 11 — «ကမ္ဘာ့အရိပ်မြေပုံ» — Episodes 6–10
+
+- Episode 6: **အမည်မဲ့မြို့၏ ဈေး** — [ဖတ်ရန်](season-11/episode-06.md)
+- Episode 7: **ဟိမဝန္တာ၏ မိုးရေစာ** — [ဖတ်ရန်](season-11/episode-07.md)
+- Episode 8: **အမေဇုန်၏ မှတ်ဉာဏ်သစ်ပင်** — [ဖတ်ရန်](season-11/episode-08.md)
+- Episode 9: **အာတိတ်ရေခဲအောက်က အိမ်** — [ဖတ်ရန်](season-11/episode-09.md)
+- Episode 10: **နေမထွက်သောကမ္ဘာ၏ သက်သေ** — [ဖတ်ရန်](season-11/episode-10.md)
+
+**Progress:** 210 / 300 episodes completed (70%). Season 11 Episodes 1–10 complete. Next: Season 11 Episodes 11–15. The nameless city, Himalayan rain-script, Amazon memory tree, and pre-time house reveal that a forgotten witness brought the Ward parents together and helped time begin. The witness's identity and the mother's forgotten name remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+

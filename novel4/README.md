@@ -207,3 +207,13 @@
 
 **Progress:** 195 / 300 episodes completed (65%). Season 10 Episodes 1–15 complete. Next: Season 10 Episodes 16–20. The pre-birth betrayal, Orion's name-giver, the mother's refusal to choose between worlds, and the origin of the seven gates remain unresolved. A nameless eighth threshold has appeared; the force behind the gates has begun to awaken. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
 
+## Season 10 — «ပထမဆုံးဖန်ဆင်းရှင်» — Episodes 16–20
+
+- Episode 16: **တံခါးနောက်က မိဘနှစ်ပါး** — [ဖတ်ရန်](season-10/episode-16.md)
+- Episode 17: **အမည်မဲ့သက်သေ၏ ရွေးချယ်မှု** — [ဖတ်ရန်](season-10/episode-17.md)
+- Episode 18: **မူလ၏အသံ** — [ဖတ်ရန်](season-10/episode-18.md)
+- Episode 19: **အချိန်မမွေးဖွားမီ စစ်ပွဲ** — [ဖတ်ရန်](season-10/episode-19.md)
+- Episode 20: **ဖန်ဆင်းရှင်၏ ပထမဆုံးမုသား** — [ဖတ်ရန်](season-10/episode-20.md)
+
+**Progress:** 200 / 300 episodes completed (66.7%). Season 10 (20/20) complete. Next: Season 11 Episodes 1–5. The pre-birth betrayal remains unresolved; the First Creator's first lie has been exposed, but the identity of the force that authorized the question of creation is still unknown. Orion's original name remains unread, and the nameless eighth threshold has begun to open. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+

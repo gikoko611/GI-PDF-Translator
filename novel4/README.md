@@ -347,3 +347,14 @@
 - Episode 20: **အချိန်၏ နောက်ဆုံးသက်သေ** — [ဖတ်ရန်](season-13/episode-20.md)
 
 **Progress:** 260 / 300 episodes completed (86.7%). Season 13 Episodes 1–20 complete. Next: Season 14 Episodes 1–5. The brothers choose to preserve the forgotten first son's existence as a witnessed possibility rather than rewrite their own births. The eighth gate closes, but the being who caused witnesses to exist begins to awaken. The first son's identity, Orion's original name-giver, the mother's true name, and the primordial being's origin remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 14 — «နောက်ဆုံးတံဆိပ်များ» — Episodes 1–5
+
+- Episode 1: **ပထမတံဆိပ် ပြန်လည်နိုးထ** — [ဖတ်ရန်](season-14/episode-01.md)
+- Episode 2: **မြေကြီးအောက်က မီး** — [ဖတ်ရန်](season-14/episode-02.md)
+- Episode 3: **ကောင်းကင်ပေါ်က အက်ကြောင်း** — [ဖတ်ရန်](season-14/episode-03.md)
+- Episode 4: **ငရဲ၏ နောက်ဆုံးစာချုပ်** — [ဖတ်ရန်](season-14/episode-04.md)
+- Episode 5: **အမည်မဲ့တံဆိပ်** — [ဖတ်ရန်](season-14/episode-05.md)
+
+**Progress:** 265 / 300 episodes completed (88.3%). Season 14 Episodes 1–5 complete. Next: Season 14 Episodes 6–10. The first five seals begin awakening across America. The brothers discover that the seals are not merely locks but bindings holding witnesses on either side of an ancient threshold. The nameless seal reveals a child connected to Orion's forgotten identity, but their relationship remains unresolved. The final two seals and the one who wrote the first contract remain unknown. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

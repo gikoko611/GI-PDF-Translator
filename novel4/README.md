@@ -174,3 +174,14 @@
 - Episode 20: **ဘုရင်နိုးထသောအခါ** — [ဖတ်ရန်](season-09/episode-20.md)
 
 **Progress:** 185 / 300 episodes completed (61.7%). Season 9 (20/20) complete. Next: Season 10 Episodes 1–5. The divided crown is broken, but the First Creator behind the Seventh King has awakened; the Ward family must now confront the origin of their own creation. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 10 — «ပထမဆုံးဖန်ဆင်းရှင်» — Episodes 1–5
+
+- Episode 1: **အိမ်ပြတင်းပေါက်ခုနစ်ပေါက်** — [ဖတ်ရန်](season-10/episode-01.md)
+- Episode 2: **ဖန်ဆင်းခြင်းမတိုင်မီ** — [ဖတ်ရန်](season-10/episode-02.md)
+- Episode 3: **အမည်မရှိသော ကလေး** — [ဖတ်ရန်](season-10/episode-03.md)
+- Episode 4: **အသံနှစ်ခု၏ တစ်ကိုယ်တည်း** — [ဖတ်ရန်](season-10/episode-04.md)
+- Episode 5: **ကမ္ဘာကို ပထမဆုံးအကြိမ် မက်မောသူ** — [ဖတ်ရန်](season-10/episode-05.md)
+
+**Progress:** 185 / 300 episodes completed (61.7%). Season 10 Episodes 1–5 complete. Next: Season 10 Episodes 6–10. The First Creator's identity remains unresolved; the Ward brothers must confront the worlds excluded by their first choices, while the erased sibling and their parents' divided history remain central mysteries. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

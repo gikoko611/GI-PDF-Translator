@@ -59,3 +59,14 @@
 - Season 7 — «ကမ္ဘာ့ပထမဆုံးအိပ်မက်» အပိုင်း 1–5: «အတ္တလန္တိတ်၏ အလွတ်မြေပုံ», «အိပ်မက်မမက်ဖူးသော မိန်းကလေး», «နိုးထနေသော သင်္ချိုင်း», «အမည်မဲ့ရေကြောင်း», «အဖြူရောင်မြို့၏ တံခါး»။
 - နောက်တစ်ဆင့်: Season 7 အပိုင်း 6–10 ကို ဆက်ရေးသားရန်။
 - လက်ရှိ PDF မထုတ်ရသေးပါ။ စီးရီးအပိုင်းများ ပြည့်စုံလာသည့်အခါ စာမျက်နှာအရေအတွက်ကို တိတိကျကျတွက်ချက်ပြီး PDF ထုတ်မည်။
+
+
+## Season 7 — Episodes 6–10
+
+- Episode 6: **အိပ်မက်မတိုင်မီက အမိန့်** — `season-07/episode-06.md`
+- Episode 7: **သဲကန္တာရ၏ မှတ်ဉာဏ်** — `season-07/episode-07.md`
+- Episode 8: **အိပ်မက်ကို စားသုံးသူ** — `season-07/episode-08.md`
+- Episode 9: **မိုက်ကယ်၏ အမှတ်တရ** — `season-07/episode-09.md`
+- Episode 10: **မဖြစ်နိုင်သော အနာဂတ်** — `season-07/episode-10.md`
+
+**Progress:** 130 / 300 episodes completed. Season 7 Episodes 1–10 complete. Next: Season 7 Episodes 11–15. Time-travel arc introduced in Episodes 6–10. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

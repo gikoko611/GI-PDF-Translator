@@ -292,3 +292,14 @@
 - Episode 15: **မျက်နှာမဲ့သူ၏ ပထမဆုံးအမည်** — [ဖတ်ရန်](season-12/episode-15.md)
 
 **Progress:** 235 / 300 episodes completed (78.3%). Season 12 Episodes 1–15 complete. Next: Season 12 Episodes 16–20. The brothers reach the nameless world's tribunal, discover the hand that wrote its law, and meet the child who concealed his own name. Elias loses a childhood memory of their mother; the faceless enemy's first name and the identity of the original remain unresolved. The final gate demands proof of one's own birth. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 12 — «အမည်မဲ့ကမ္ဘာများ၏ စစ်ပွဲ» — Episodes 16–20
+
+- Episode 16: **မွေးဖွားခြင်းကို သက်သေပြသူ** — [ဖတ်ရန်](season-12/episode-16.md)
+- Episode 17: **ခွဲထွက်ခြင်းမတိုင်မီ** — [ဖတ်ရန်](season-12/episode-17.md)
+- Episode 18: **အဖေကို မွေးဖွားခဲ့သူ** — [ဖတ်ရန်](season-12/episode-18.md)
+- Episode 19: **အဖြူရောင်တံခါး၏ သော့ကိုင်သူ** — [ဖတ်ရန်](season-12/episode-19.md)
+- Episode 20: **အမည်မဲ့ကမ္ဘာများ၏ စစ်ပွဲ** — [ဖတ်ရန်](season-12/episode-20.md)
+
+**Progress:** 240 / 300 episodes completed (80%). Season 12 (20/20) complete. Next: Season 13 Episodes 1–5. The brothers prove their own existence, uncover a possible shared origin before their separation, and learn that the one who enabled their father's existence is not necessarily their mother. The nameless worlds are linked, but the white gate remains unopened. The faceless one's first identity, the mother's true name, Orion's name-giver, and the being older than the First Creator remain unresolved. Season 13 is titled «အချိန်၏ နောက်ဆုံးသက်သေ». PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

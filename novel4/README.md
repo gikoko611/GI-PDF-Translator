@@ -314,3 +314,14 @@
 - Episode 5: **အချိန်၏ ပထမဆုံးသက်သေ** — [ဖတ်ရန်](season-13/episode-05.md)
 
 **Progress:** 245 / 300 episodes completed (81.7%). Season 13 Episodes 1–5 complete. Next: Season 13 Episodes 6–10. A future corpse bearing Orion's face leads the brothers to 1986, where they meet a man not yet born and a possible third brother. They discover a town trapped on the day it died and encounter the first witness of time. A child who claims to have decided to erase the brothers before their birth now waits beyond the Witness door. The mother's true name, Orion's name-giver, and the identity of the being older than the First Creator remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 13 — «အချိန်၏ နောက်ဆုံးသက်သေ» — Episodes 6–10
+
+- Episode 6: **မွေးဖွားခြင်းမတိုင်မီက တရားခွင်** — [ဖတ်ရန်](season-13/episode-06.md)
+- Episode 7: **မဖြစ်လာခဲ့သော အနာဂတ်သုံးခု** — [ဖတ်ရန်](season-13/episode-07.md)
+- Episode 8: **အစ်ကိုဟု ခေါ်ခဲ့သော အမည်** — [ဖတ်ရန်](season-13/episode-08.md)
+- Episode 9: **မေ့ခြင်း၏ ပထမဆုံးနေ့** — [ဖတ်ရန်](season-13/episode-09.md)
+- Episode 10: **ပထမဆုံးသား၏ အရိပ်** — [ဖတ်ရန်](season-13/episode-10.md)
+
+**Progress:** 250 / 300 episodes completed (83.3%). Season 13 Episodes 1–10 complete. Next: Season 13 Episodes 11–15. The brothers face a pre-birth tribunal and witness three futures that never came to pass. They learn of a forgotten first son, erased so Elias and Micah could be born, while the identity of the one who burned his name remains concealed. The child may be connected to Orion, but this is not yet confirmed. The mother's true name, the original name-giver, and the entity older than the First Creator remain unresolved. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

@@ -129,4 +129,15 @@
 - Episode 19: **ကမ္ဘာတစ်ခုလုံး၏ ရွေးချယ်မှု** — [ဖတ်ရန်](season-08/episode-19.md)
 - Episode 20: **အဆုံးသတ်ပြီးနောက်** — [ဖတ်ရန်](season-08/episode-20.md)
 
-**Progress:** 160 / 300 episodes completed. Season 8 (20/20) complete. Next: Season 9 Episodes 1–5. Season 8 concludes the end-times and rewritten-boundaries arc; the next season opens the mystery of seven gates and their keepers. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+**Progress:** 165 / 300 episodes completed (55%). Season 8 (20/20) complete; Season 9 Episodes 1–5 complete. Next: Season 9 Episodes 6–10. Season 8 concludes the end-times and rewritten-boundaries arc; Season 9 begins the mystery of seven gates and the Seventh King. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+
+## Season 9 — «သတ္တမမြောက်ဘုရင်» — Episodes 1–5
+
+- Episode 1: **သတ္တမမြောက်တံခါး** — [ဖတ်ရန်](season-09/episode-01.md)
+- Episode 2: **အချိန်မတိုင်မီနိုင်ငံ** — [ဖတ်ရန်](season-09/episode-02.md)
+- Episode 3: **အရိပ်မရှိသောတံခါးစောင့်** — [ဖတ်ရန်](season-09/episode-03.md)
+- Episode 4: **ခုနစ်တံခါး၏မြေပုံ** — [ဖတ်ရန်](season-09/episode-04.md)
+- Episode 5: **ဘုရင်၏ပထမဆုံးအမည်** — [ဖတ်ရန်](season-09/episode-05.md)
+
+**Progress:** 165 / 300 episodes completed (55%). Season 9 Episodes 1–5 complete. Next: Season 9 Episodes 6–10. The first gate reveals Antechрон, the shadowless gatekeeper, the map of seven gates, and Micah's connection to the Seventh King. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.

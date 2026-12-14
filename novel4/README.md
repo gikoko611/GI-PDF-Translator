@@ -422,4 +422,19 @@
 - Episode 14: **မဖန်ဆင်းလိုသောသူ** — [ဖတ်ရန်](season-15/episode-14.md)
 - Episode 15: **တံခါးမပိတ်မီ နောက်ဆုံးည** — [ဖတ်ရန်](season-15/episode-15.md)
 
-**Progress:** 295 / 300 episodes completed (98.3%). Season 15 Episodes 1–15 complete. Next: Season 15 Episodes 16–20 — the final five episodes and series conclusion. The eighth gate, the unmade worlds, the forgotten sibling, and the future Elias converge on the final choice: whether creation can remain free without erasing the lives that might have been. PDF has not yet been generated; final page count will be measured after the complete manuscript is assembled.
+
+## Season 15 — «အမည်မရှိသော နောက်ဆုံးစစ်ပွဲ» — Episodes 16–20 (Series Finale)
+
+- Episode 16: **တံခါးကို ပိုင်ဆိုင်သူ** — [ဖတ်ရန်](season-15/episode-16.md)
+- Episode 17: **နာမည်မရှိသော ညီအစ်ကို** — [ဖတ်ရန်](season-15/episode-17.md)
+- Episode 18: **မဖန်ဆင်းသူ၏ ရွေးချယ်မှု** — [ဖတ်ရန်](season-15/episode-18.md)
+- Episode 19: **နောက်ဆုံးသက်သေ၏ အိမ်** — [ဖတ်ရန်](season-15/episode-19.md)
+- Episode 20: **လမ်းမဆုံးသော မုဆိုးများ** — [ဖတ်ရန်](season-15/episode-20.md)
+
+**Progress: 300 / 300 episodes completed (100%).** All 15 seasons and all 300 episodes are complete. The series finale resolves the nameless war by ending ownership over the gate: every world may choose whether to come into being, and no witness is forced into a role. The future Elias chooses his own path; the forgotten child chooses the name Arin without being forced into a fixed family identity; Orion accepts that he need not know the identity of his name-giver; and Elias and Micah return to the road in Nightjar.
+
+### Complete manuscript and PDF
+- Complete source manuscript: novel4/season-01/ through novel4/season-15/ (300 episode Markdown files).
+- PDF builder: [build_pdf.py](build_pdf.py)
+- GitHub Actions PDF workflow: [build-novel4-pdf.yml](../.github/workflows/build-novel4-pdf.yml)
+- PDF page count and file size: will be recorded after the GitHub Actions build completes successfully. The PDF is not yet available at this commit; download link will be added after the artifact is verified.

@@ -1,10 +1,6 @@
 name: Build The Last Blood of the Gods Myanmar PDF
 
 on:
-  push:
-    paths:
-      - "novel5/**"
-      - ".github/workflows/build-novel5-pdf.yml"
   workflow_dispatch:
 
 permissions:

@@ -437,4 +437,6 @@
 - Complete source manuscript: novel4/season-01/ through novel4/season-15/ (300 episode Markdown files).
 - PDF builder: [build_pdf.py](build_pdf.py)
 - GitHub Actions PDF workflow: [build-novel4-pdf.yml](../.github/workflows/build-novel4-pdf.yml)
-- PDF page count and file size: will be recorded after the GitHub Actions build completes successfully. The PDF is not yet available at this commit; download link will be added after the artifact is verified.
+- **Verified PDF:** 1,447 A5 pages; 2,807,672 bytes (about 2.68 MiB); 300 episode files included.
+- **GitHub Actions artifact:** [Download PDF ZIP](https://github.com/gikoko611/GI-PDF-Translator/actions/runs/49185670412/artifacts/16706281734) (artifact retained for 90 days).
+- **Build run:** [Successful PDF build](https://github.com/gikoko611/GI-PDF-Translator/actions/runs/49185670412).

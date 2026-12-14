@@ -32,9 +32,9 @@ for path in files:
         title = title_line.split(":", 1)[1].strip()
     elif title_line.startswith("# ရာသီ") and len(headings) > 1 and headings[1][1].startswith("## "):
         title_idx, title_line = headings[1]
-        title = re.sub(r"^#+\\s*", "", title_line).strip()
+        title = re.sub(r"^#+\s*", "", title_line).strip()
     else:
-        title = re.sub(r"^#+\\s*", "", title_line).strip()
+        title = re.sub(r"^#+\s*", "", title_line).strip()
     if not title:
         raise SystemExit(f"Missing title: {path}")
     anchor = f"s{season:02d}e{ep:02d}"

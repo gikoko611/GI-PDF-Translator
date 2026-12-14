@@ -24,13 +24,17 @@ for path in files:
     ep = int(re.search(r"episode-(\d+)", path.name).group(1))
     raw = path.read_text(encoding="utf-8")
     lines = raw.splitlines()
-    title = None
-    title_idx = None
-    for i, line in enumerate(lines):
-        if line.startswith("#") and not line.lower().startswith("# episode"):
-            title = re.sub(r"^#+\s*", "", line).strip()
-            title_idx = i
-            break
+    headings = [(i, line) for i, line in enumerate(lines) if line.startswith("#")]
+    if not headings:
+        raise SystemExit(f"Missing title: {path}")
+    title_idx, title_line = headings[0]
+    if title_line.lower().startswith("# episode") and ":" in title_line:
+        title = title_line.split(":", 1)[1].strip()
+    elif title_line.startswith("# ရာသီ") and len(headings) > 1 and headings[1][1].startswith("## "):
+        title_idx, title_line = headings[1]
+        title = re.sub(r"^#+\\s*", "", title_line).strip()
+    else:
+        title = re.sub(r"^#+\\s*", "", title_line).strip()
     if not title:
         raise SystemExit(f"Missing title: {path}")
     anchor = f"s{season:02d}e{ep:02d}"

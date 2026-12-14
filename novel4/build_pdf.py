@@ -7,8 +7,8 @@ from weasyprint import HTML, CSS
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
 DIST.mkdir(exist_ok=True)
-files = sorted((ROOT / "season-01").parent.glob("season-*/*episode-*.md"))
-files = sorted(files, key=lambda p: (int(re.search(r"season-(\d+)", str(p)).group(1)), int(re.search(r"episode-(\d+)", p.name).group(1))))
+files = list(ROOT.glob("season-*/*episode-*.md"))
+files.sort(key=lambda p: (int(re.search(r"season-(\d+)", str(p)).group(1)), int(re.search(r"episode-(\d+)", p.name).group(1))))
 if len(files) != 300:
     raise SystemExit(f"Expected 300 episode files, found {len(files)}")
 
@@ -16,15 +16,22 @@ parts = []
 toc = []
 for path in files:
     season = int(re.search(r"season-(\d+)", str(path)).group(1))
+    ep_no = re.search(r"episode-(\d+)", path.name).group(1)
     raw = path.read_text(encoding="utf-8")
-    match = re.search(r"^## Episode\s+(\d+)\s*:\s*(.+)$", raw, re.M)
-    if not match:
-        raise SystemExit(f"Missing episode heading: {path}")
-    ep_no, title = match.group(1), match.group(2).strip()
+    lines = raw.splitlines()
+    title = None
+    title_line_index = None
+    for i, line in enumerate(lines):
+        if line.startswith("#") and not re.match(r"^#\s*Season\b", line, re.I):
+            title = re.sub(r"^#+\s*", "", line).strip()
+            title = re.sub(r"^Episode\s+\d+\s*:\s*", "", title, flags=re.I)
+            title_line_index = i
+            break
+    if not title:
+        raise SystemExit(f"Missing episode title: {path}")
     anchor = f"s{season:02d}e{int(ep_no):02d}"
     toc.append(f'<li><a href="#{anchor}">Season {season} · Episode {ep_no}: {title}</a></li>')
-    body = re.sub(r"^# Season .*?\n", "", raw, count=1)
-    body = re.sub(r"^## Episode .*?\n", "", body, count=1)
+    body = "\n".join(line for i, line in enumerate(lines) if i not in (0, title_line_index))
     html_body = markdown.markdown(body, extensions=["extra", "sane_lists"])
     parts.append(f'<section class="episode" id="{anchor}"><h1>Season {season} · Episode {ep_no}</h1><h2>{title}</h2>{html_body}</section>')
 
